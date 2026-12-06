@@ -1,6 +1,7 @@
 **frontend**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-1f1f1f?style=flat&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1f1f1f?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-1f1f1f?style=flat&logo=react&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-1f1f1f?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1f1f1f?style=flat&logo=css3&logoColor=white)
